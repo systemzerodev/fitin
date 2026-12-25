@@ -1,0 +1,5 @@
+# macOS / Linux / Git Bash
+touch .nojekyll
+
+# Windows PowerShell
+New-Item .nojekyll -ItemType File

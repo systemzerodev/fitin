@@ -1,0 +1,13 @@
+# Lingkungan & kunci rahasia
+.env
+.env.*
+*.local
+
+# Sistem operasi & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache atau paket lokal (jika nanti dipakai)
+node_modules/
